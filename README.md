@@ -1,6 +1,7 @@
 <!-- FURY-CITY:PROJECT-HEADER:START -->
 <p align="center">
 <img src="assets/exports/Fury%20City_%20Buenos%20Aires%20Sin%20L%C3%ADmites.png" alt="FURY CITY - Buenos Aires Sin Límites" width="100%">
+<img src="assets/exports/argentina-dusk.jpg" alt="FURY CITY - Argentina Dusk" width="100%">
 </p>
 <p align="center">
 <img src="assets/exports/project-progress.svg" alt="FURY CITY roadmap progress" width="100%">
@@ -159,4 +160,5 @@ Write-Host "Initial files created successfully!" -ForegroundColor Green
 
 # Open the project in VS Code
 code .
+
 
