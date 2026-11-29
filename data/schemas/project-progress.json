@@ -1,0 +1,248 @@
+{
+  "project": "FURY CITY",
+  "version": 1,
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "Foundation",
+      "tasks": [
+        {
+          "id": "M0-01",
+          "name": "Repositorio y estructura inicial",
+          "status": "completed"
+        },
+        {
+          "id": "M0-02",
+          "name": "Documentación principal",
+          "status": "completed"
+        },
+        {
+          "id": "M0-03",
+          "name": "Convenciones de desarrollo",
+          "status": "completed"
+        },
+        {
+          "id": "M0-04",
+          "name": "Arquitectura conceptual y ADR-0001",
+          "status": "completed"
+        },
+        {
+          "id": "M0-05",
+          "name": "Definición geográfica inicial",
+          "status": "completed"
+        },
+        {
+          "id": "M0-06",
+          "name": "Evaluación preliminar de motores",
+          "status": "completed"
+        },
+        {
+          "id": "M0-07",
+          "name": "Identidad visual oficial",
+          "status": "pending"
+        },
+        {
+          "id": "M0-08",
+          "name": "Sistema de progreso automatizado",
+          "status": "in_progress"
+        },
+        {
+          "id": "M0-09",
+          "name": "Política definitiva de licencias",
+          "status": "pending"
+        },
+        {
+          "id": "M0-10",
+          "name": "Configuración de GitHub y colaboración",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M1",
+      "name": "World Data Prototype",
+      "tasks": [
+        {
+          "id": "M1-01",
+          "name": "Modelo territorial",
+          "status": "pending"
+        },
+        {
+          "id": "M1-02",
+          "name": "Sistema de coordenadas",
+          "status": "pending"
+        },
+        {
+          "id": "M1-03",
+          "name": "Fuentes geográficas",
+          "status": "pending"
+        },
+        {
+          "id": "M1-04",
+          "name": "Esquemas de datos",
+          "status": "pending"
+        },
+        {
+          "id": "M1-05",
+          "name": "Primer sector urbano",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "Engine Benchmark",
+      "tasks": [
+        {
+          "id": "M2-01",
+          "name": "Prototipo de entorno urbano",
+          "status": "pending"
+        },
+        {
+          "id": "M2-02",
+          "name": "Prueba de streaming",
+          "status": "pending"
+        },
+        {
+          "id": "M2-03",
+          "name": "Prueba de conducción",
+          "status": "pending"
+        },
+        {
+          "id": "M2-04",
+          "name": "Prueba de tráfico e IA",
+          "status": "pending"
+        },
+        {
+          "id": "M2-05",
+          "name": "Selección documentada del motor",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "First Playable District",
+      "tasks": [
+        {
+          "id": "M3-01",
+          "name": "Territorio inicial",
+          "status": "pending"
+        },
+        {
+          "id": "M3-02",
+          "name": "Entorno urbano",
+          "status": "pending"
+        },
+        {
+          "id": "M3-03",
+          "name": "Jugador y controles",
+          "status": "pending"
+        },
+        {
+          "id": "M3-04",
+          "name": "Vehículo funcional",
+          "status": "pending"
+        },
+        {
+          "id": "M3-05",
+          "name": "Primera compilación jugable",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "Urban Simulation",
+      "tasks": [
+        {
+          "id": "M4-01",
+          "name": "Red vial y navegación",
+          "status": "pending"
+        },
+        {
+          "id": "M4-02",
+          "name": "Tráfico vehicular",
+          "status": "pending"
+        },
+        {
+          "id": "M4-03",
+          "name": "Peatones y personajes",
+          "status": "pending"
+        },
+        {
+          "id": "M4-04",
+          "name": "Ciclo ambiental",
+          "status": "pending"
+        },
+        {
+          "id": "M4-05",
+          "name": "Eventos del mundo",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "name": "Gameplay",
+      "tasks": [
+        {
+          "id": "M5-01",
+          "name": "Sistema de misiones",
+          "status": "pending"
+        },
+        {
+          "id": "M5-02",
+          "name": "Interacciones",
+          "status": "pending"
+        },
+        {
+          "id": "M5-03",
+          "name": "Economía y progresión",
+          "status": "pending"
+        },
+        {
+          "id": "M5-04",
+          "name": "Interfaz de usuario",
+          "status": "pending"
+        },
+        {
+          "id": "M5-05",
+          "name": "Guardado y persistencia",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "name": "Expansion",
+      "tasks": [
+        {
+          "id": "M6-01",
+          "name": "Expansión territorial",
+          "status": "pending"
+        },
+        {
+          "id": "M6-02",
+          "name": "Optimización",
+          "status": "pending"
+        },
+        {
+          "id": "M6-03",
+          "name": "Herramientas de modificación",
+          "status": "pending"
+        },
+        {
+          "id": "M6-04",
+          "name": "Pruebas de calidad",
+          "status": "pending"
+        },
+        {
+          "id": "M6-05",
+          "name": "Preparación de lanzamiento",
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}

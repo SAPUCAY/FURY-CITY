@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "FC-URBAN-PROTOTYPE-1.0",
+  "title": "FURY CITY Urban Prototype Dataset",
+  "type": "object",
+  "required": ["prototype_id", "version", "units", "bounds", "intersections", "roads", "buildings", "vehicles", "pedestrians"],
+  "properties": {
+    "prototype_id": {
+      "const": "FC-PROTOTYPE-URBAN-001"
+    },
+    "version": {
+      "type": "string"
+    },
+    "units": {
+      "const": "meters"
+    },
+    "bounds": {
+      "type": "object",
+      "required": ["width", "height", "origin"],
+      "properties": {
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "exclusiveMinimum": 0},
+        "origin": {"$ref": "#/$defs/vector3"}
+      },
+      "additionalProperties": false
+    },
+    "intersections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position"],
+        "properties": {
+          "id": {"type": "string"},
+          "position": {"$ref": "#/$defs/vector3"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "roads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "start", "end", "width"],
+        "properties": {
+          "id": {"type": "string"},
+          "start": {"type": "string"},
+          "end": {"type": "string"},
+          "width": {"type": "number", "exclusiveMinimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "buildings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position", "width", "depth", "height"],
+        "properties": {
+          "id": {"type": "string"},
+          "position": {"$ref": "#/$defs/vector3"},
+          "width": {"type": "number", "exclusiveMinimum": 0},
+          "depth": {"type": "number", "exclusiveMinimum": 0},
+          "height": {"type": "number", "exclusiveMinimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "vehicles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position", "heading"],
+        "properties": {
+          "id": {"type": "string"},
+          "position": {"$ref": "#/$defs/vector3"},
+          "heading": {"type": "number"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "pedestrians": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position"],
+        "properties": {
+          "id": {"type": "string"},
+          "position": {"$ref": "#/$defs/vector3"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "vector3": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "z": {"type": "number"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
