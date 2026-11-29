@@ -1,10 +1,10 @@
-# FURY CITY — Estado del proyecto
+# FURY CITY - Estado del proyecto
 
 > Avance calculado automáticamente desde el registro de tareas.
 
 ## Progreso global
 
-**15%**
+**15.0%**
 
 - Completadas: 6
 - En curso: 1
@@ -22,6 +22,7 @@
 | M4 | Urban Simulation | 0 | 5 | 0% |
 | M5 | Gameplay | 0 | 5 | 0% |
 | M6 | Expansion | 0 | 5 | 0% |
+
 ## Criterio de cálculo
 
 El porcentaje global es la proporción de tareas completadas sobre el total de tareas registradas. Cada tarea tiene el mismo peso.
@@ -32,4 +33,4 @@ El indicador mide el cumplimiento del roadmap registrado, no el porcentaje de c�
 
 ## Última actualización
 
-2026-11-29 16:07:29
+2026-11-29 16:28:02

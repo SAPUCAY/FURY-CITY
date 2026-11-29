@@ -1,3 +1,14 @@
+<!-- FURY-CITY:PROJECT-HEADER:START -->
+<p align="center">
+<img src="assets/exports/Fury%20City_%20Buenos%20Aires%20Sin%20L%C3%ADmites.png" alt="FURY CITY - Buenos Aires Sin Límites" width="100%">
+</p>
+<p align="center">
+<img src="assets/exports/project-progress.svg" alt="FURY CITY roadmap progress" width="100%">
+</p>
+<p align='center'><b>6 / 40 tareas completadas</b> | 1 en curso | 33 pendientes</p>
+<p align='center'><a href='docs/PROJECT-STATUS.md'>Ver informe completo del progreso</a></p>
+<!-- FURY-CITY:PROJECT-HEADER:END -->
+
 
 # FURY CITY - Create initial documentation files
 
@@ -148,3 +159,4 @@ Write-Host "Initial files created successfully!" -ForegroundColor Green
 
 # Open the project in VS Code
 code .
+

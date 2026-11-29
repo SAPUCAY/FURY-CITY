@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="66" viewBox="0 0 720 66">
+<rect width="720" height="66" rx="10" fill="#111827"/>
+<text x="20" y="24" fill="#ffffff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">FURY CITY - ROADMAP PROGRESS</text>
+<text x='700' y='24' fill='#ffffff' font-family='Arial,sans-serif' font-size='14' text-anchor='end'>15.0%</text>
+<rect x="20" y="38" width="680" height="12" rx="6" fill="#374151"/>
+<rect x='20' y='38' width='102' height='12' rx='6' fill='#168BFF'/>
+</svg>
